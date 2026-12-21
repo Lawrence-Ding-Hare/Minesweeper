@@ -2,7 +2,7 @@
 
 一款 **Windows 11 原生扫雷游戏**，基于 **WinUI 3 / Windows App SDK** 构建，完整遵循 Windows 11 设计语言（Fluent Design、Mica/亚克力材质）。
 
-![Windows](https://img.shields.io/badge/Windows-11%20%7C%2010%201809%2B-blue) ![.NET](https://img.shields.io/badge/.NET-8.0-purple) ![WinUI](https://img.shields.io/badge/WinUI-3.1.7-0b66c3) ![Tests](https://img.shields.io/badge/Tests-55%20passed-brightgreen) ![License](https://img.shields.io/badge/License-MIT%20%2B%20Additional-green)
+![Windows](https://img.shields.io/badge/Windows-11%20%7C%2010%201809%2B-blue) ![.NET](https://img.shields.io/badge/.NET-8.0-purple) ![WinUI](https://img.shields.io/badge/WinUI-3.1.7-0b66c3) ![Tests](https://img.shields.io/badge/Tests-55%20passed-brightgreen) ![License](https://img.shields.io/badge/License-SARNSL--A--1.0-custom-lightgrey)
 
 ## 📸 截图
 
@@ -89,20 +89,6 @@ MSBuild src/Minesweeper/Minesweeper.csproj /p:Configuration=Release /p:Platform=
 
 ## 📝 许可证
 
-Copyright © 2026 Lawrence
+本仓库当前版本中由项目作者持有或有权授权的源代码、文档及其他原创材料采用 **SARNSL-A 1.0**（`LicenseRef-SARNSL-A-1.0`）。它保留 SARNSL 1.0 的互惠、免费分发和对应源码要求，并排除 Anthropic, PBC、其关联方、代表其行事的人员及为其利益运行的系统。该自定义源码可见许可不属于 OSI 认可的开源许可。[完整正文](LICENSE) · [许可适用范围](LICENSE-SCOPE.md)
 
-本仓库当前版本中由项目作者有权授权的源代码及项目文档采用 **GNU GPL v3.0（GPL-3.0-only）**。分发受 GPL 覆盖的程序或修改版时，须按 GPL 向接收者提供对应源码。第三方依赖、运行库及其附带材料适用各自的许可证。 [GPL v3 正文](LICENSE)
-
-此前已发布版本、历史安装包和其中的第三方材料，按其发布时适用的条款继续使用。换证前最后一次提交为 `aa6cae79d728`。 [旧版许可及附加条款](LICENSE-LEGACY)
-
-## 🛠️ 技术栈
-
-- [WinUI 3 / Windows App SDK 1.7](https://learn.microsoft.com/windows/apps/winui/winui3/)
-- .NET 8
-- xunit（单元测试）
-- Mica / Acrylic 背景材质
-- 单项目 MSIX 打包 / 自包含部署
-
----
-
-⭐ 如果这个项目对你有帮助，欢迎 Star！有问题请提 [Issue](https://github.com/phcwpm2kaf28-boop/Minesweeper/issues)。
+第三方依赖、运行库、框架、图标、字体、媒体及其他第三方材料按各自许可使用。本次换证仅适用于当前版本中项目作者有权授权的材料。此前按 GPL-3.0 发布的版本和已授出的 GPL 权利继续有效，不因换证撤销。[GPL-3.0 历史正文](LICENSE-GPL-3.0-LEGACY) · [此前许可记录](LICENSE-LEGACY)
